@@ -1,0 +1,8 @@
+cat /etc/os-release > explore_system.txt
+ps aux
+systemctl list-units --type=service
+Command to define free space: df -h
+Command to find size of /root: du -sh /root
+which vi
+whereis vi
+type -a vi

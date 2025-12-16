@@ -1,0 +1,7 @@
+You can use /pattern to look for the item you want. The pattern can be regex. Use 'n' for the next item and 'N' to go backwards.
+
+-F, --classify[=WHEN]
+              append indicator (one of */=>@|) to entries WHEN
+man 5 passwd > passwd_output.txt
+man 5 passwd > passwd_output.txt
+man -k systemd > system_output.txt

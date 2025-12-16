@@ -1,0 +1,3 @@
+Directory: /var/log
+Files: 36
+Folders: 8
